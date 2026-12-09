@@ -13,8 +13,6 @@
 | [kms-suite](https://github.com/Crew1pse/kms-suite) | Учебный набор: threshold KMS (Shamir), журнал прозрачности, FROST, E2EE-мессенджер, формальная верификация | Python, Docker Compose, Vault/OpenBao, ProVerif |
 | [_Detection_Face](https://github.com/Crew1pse/_Detection_Face) | Курсовая: видеоаналитика для ритейла, каскад «детекция лиц → пол и возраст» | FastAPI, YOLOv8/v11, ResNet18, JavaScript |
 
-> Метрики моделей в `incident-predictor` получены на синтетических данных, а `kms-suite` и AI-SENTINEL учебные. Подробности и ограничения указаны в README каждого проекта.
-
 ## Технологии
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
